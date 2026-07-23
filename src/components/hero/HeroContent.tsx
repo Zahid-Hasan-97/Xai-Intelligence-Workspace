@@ -1,43 +1,41 @@
 export const HeroContent = () => {
     return (
-        <div className="flex flex-col justify-center">
-
+        <div className="flex flex-col items-start justify-center">
             {/* Badge */}
-            <div className="mb-6">
-                <span className="rounded-full border border-zinc-300 px-4 py-2 text-sm font-medium text-zinc-700">
-                    ✦ AI Intelligence Workspace
-                </span>
+            <div className="mb-6 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-gray-300 backdrop-blur-sm">
+                ✨ AI Intelligence Workspace
             </div>
 
             {/* Heading */}
-            <h1 className="max-w-3xl text-6xl font-bold leading-tight tracking-tight text-zinc-900">
-                Transform Raw Data Into Intelligent Decisions.
+            <h1 className="max-w-2xl text-5xl font-bold leading-tight text-white lg:text-7xl">
+                Transform
+                <br />
+                Raw Data Into
+                <br />
+                Intelligent Decisions
             </h1>
 
             {/* Description */}
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-600">
-                Analyze, organize and transform complex data into actionable
-                insights using intelligent AI workflows built for modern teams.
+            <p className="mt-8 max-w-xl text-lg leading-8 text-gray-400">
+                Turn scattered information into structured insights with intelligent
+                workflows, automation, and AI-powered decision making.
             </p>
 
             {/* Buttons */}
-            <div className="mt-10 flex items-center gap-4">
-
-                <button className="rounded-full bg-zinc-900 px-7 py-3 font-medium text-white transition-all duration-300 hover:bg-zinc-800">
+            <div className="mt-10 flex flex-wrap gap-4">
+                <button className="rounded-xl bg-white px-6 py-3 font-medium text-black transition hover:scale-105">
                     Get Started
                 </button>
 
-                <button className="rounded-full border border-zinc-300 px-7 py-3 font-medium text-zinc-900 transition-all duration-300 hover:bg-zinc-100">
-                    Live Demo
+                <button className="rounded-xl border border-white/20 px-6 py-3 font-medium text-white transition hover:bg-white/10">
+                    View Demo
                 </button>
-
             </div>
 
-            {/* Small Text */}
-            <p className="mt-8 text-sm text-zinc-500">
-                Trusted by modern teams building AI-powered products.
+            {/* Bottom Text */}
+            <p className="mt-8 text-sm text-gray-500">
+                Built for modern teams and AI-powered businesses.
             </p>
-
         </div>
     );
 };
